@@ -1,7 +1,5 @@
 # Firebase Security Rules
 
-Since I cannot access your Firebase Console directly, you need to update these rules manually to allow the app to save data.
-
 ## 1. Firestore Database Rules
 Go to **Firebase Console** -> **Firestore Database** -> **Rules** tab, and paste this:
 
